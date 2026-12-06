@@ -1,18 +1,15 @@
-# Big O Cleaning Co. — Digital Transformation Showcase V2.0
+# Big O Cleaning Co. — Digital Transformation Showcase V3.0
 
-Private, non-production website concept for internal review. Navy, yellow and white brand direction; responsive homepage and three service landing pages.
+Proposed website redesign for review. V2.0 remains on the deployed main branch until release approval. The V3 branch is public source, not a private preview.
 
-## Preview locally
-Open `index.html` in a browser, or run `python -m http.server 8000` from the repository and open `http://localhost:8000`. No build step or external service is needed.
+## Local preview
+Open index.html in a browser or serve this directory with `python -m http.server 8000`. No dependencies, tracking, external calls or build step.
 
-## Pages
-- `index.html`: homepage, service approach, FAQs and demo quote form
-- `commercial.html`: commercial cleaning and recurring contract pathway
-- `residential.html`: residential service pathway
-- `vacation-rentals.html`: rental turnover pathway
+## Improvements
+- Unified SVG O-mark and premium navy/gold design system.
+- Homepage plus commercial, residential, vacation rental and property management pages.
+- Demo quote form with portfolio requests, sample autofill and reset.
+- Clear illustrative-image disclosures; no invented credentials, testimonials, pricing or contact information.
 
-## Review boundaries
-All photographs are illustrative concept assets, not verified company staff or completed jobs. No fake testimonials, contact details or unverified certifications are included. Service scope, coverage, pricing and brand adoption remain subject to owner approval. Quote demo does not send, store or book anything. No production deployment authorized. Keep repository private until a release decision is recorded.
-
-## Next milestone
-Owner review, authenticated imagery, final logo assets, business verification, accessibility and cross-browser checks, authorized deployment decision.
+## Release gates
+Owner approval, authentic imagery, trademark clearance and business verification are outstanding. Quote form does not send or store information. Review browser QA before merging. Production site/domain remains untouched.

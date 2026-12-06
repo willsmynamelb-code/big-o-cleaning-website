@@ -1,27 +1,40 @@
-# V2.0 quality assurance
+# V3.0 QA — local Chromium document rendering
 
-Local Chromium document-content rendering: 4 pages × 4 widths; demo quote tests × 4 widths. Navigation destinations checked statically; service preselection tested with simulated URL query because the browser environment blocks direct file and HTTP navigation.
+- All local links, CSS, icon and fragments resolve; no duplicate IDs.
+- 1440px commercial.html: layout, images, menu where applicable pass
+- 1440px index.html: layout, images, menu where applicable pass
+- 1440px property-management.html: layout, images, menu where applicable pass
+- 1440px residential.html: layout, images, menu where applicable pass
+- 1440px vacation-rentals.html: layout, images, menu where applicable pass
+- 1440px: all four service links (static href and simulated destination query), sample fill, demo submission and reset pass
+- 1440px: invalid ZIP rejected
+- 1024px commercial.html: layout, images, menu where applicable pass
+- 1024px index.html: layout, images, menu where applicable pass
+- 1024px property-management.html: layout, images, menu where applicable pass
+- 1024px residential.html: layout, images, menu where applicable pass
+- 1024px vacation-rentals.html: layout, images, menu where applicable pass
+- 1024px: all four service links (static href and simulated destination query), sample fill, demo submission and reset pass
+- 1024px: invalid ZIP rejected
+- 768px commercial.html: layout, images, menu where applicable pass
+- 768px index.html: layout, images, menu where applicable pass
+- 768px property-management.html: layout, images, menu where applicable pass
+- 768px residential.html: layout, images, menu where applicable pass
+- 768px vacation-rentals.html: layout, images, menu where applicable pass
+- 768px: all four service links (static href and simulated destination query), sample fill, demo submission and reset pass
+- 768px: invalid ZIP rejected
+- 390px commercial.html: layout, images, menu where applicable pass
+- 390px index.html: layout, images, menu where applicable pass
+- 390px property-management.html: layout, images, menu where applicable pass
+- 390px residential.html: layout, images, menu where applicable pass
+- 390px vacation-rentals.html: layout, images, menu where applicable pass
+- 390px: all four service links (static href and simulated destination query), sample fill, demo submission and reset pass
+- 390px: invalid ZIP rejected
+- 320px commercial.html: layout, images, menu where applicable pass
+- 320px index.html: layout, images, menu where applicable pass
+- 320px property-management.html: layout, images, menu where applicable pass
+- 320px residential.html: layout, images, menu where applicable pass
+- 320px vacation-rentals.html: layout, images, menu where applicable pass
+- 320px: all four service links (static href and simulated destination query), sample fill, demo submission and reset pass
+- 320px: invalid ZIP rejected
 
-- All local navigation targets and fragments exist; no duplicate IDs.
-- 1440px — index.html: pass (rendered content and menu; service query simulated)
-- 1440px — commercial.html: pass (rendered content and menu; service query simulated)
-- 1440px — residential.html: pass (rendered content and menu; service query simulated)
-- 1440px — vacation-rentals.html: pass (rendered content and menu; service query simulated)
-- 1440px — quote validation & preview: pass
-- 768px — index.html: pass (rendered content and menu; service query simulated)
-- 768px — commercial.html: pass (rendered content and menu; service query simulated)
-- 768px — residential.html: pass (rendered content and menu; service query simulated)
-- 768px — vacation-rentals.html: pass (rendered content and menu; service query simulated)
-- 768px — quote validation & preview: pass
-- 390px — index.html: pass (rendered content and menu; service query simulated)
-- 390px — commercial.html: pass (rendered content and menu; service query simulated)
-- 390px — residential.html: pass (rendered content and menu; service query simulated)
-- 390px — vacation-rentals.html: pass (rendered content and menu; service query simulated)
-- 390px — quote validation & preview: pass
-- 320px — index.html: pass (rendered content and menu; service query simulated)
-- 320px — commercial.html: pass (rendered content and menu; service query simulated)
-- 320px — residential.html: pass (rendered content and menu; service query simulated)
-- 320px — vacation-rentals.html: pass (rendered content and menu; service query simulated)
-- 320px — quote validation & preview: pass
-
-No JavaScript page errors detected. No production endpoints, submissions or payments. Actual hosted navigation, Firefox/Safari, formal accessibility audit, real device testing, production analytics and live deployment are not verified.
+No page errors. Images illustrative. No actual data sent. HTTP/file navigation blocked by browser administrator; CSS inlined for test, service navigation simulated. Hosted V3, Safari/Firefox and formal accessibility testing outstanding.
