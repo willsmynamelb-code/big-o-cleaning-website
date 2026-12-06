@@ -1,0 +1,13 @@
+{
+  "name": "big-o-cleaning-figma-preview",
+  "version": "4.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node preview.mjs",
+    "start": "node preview.mjs",
+    "build": "node build.mjs",
+    "preview": "node preview.mjs --dist"
+  },
+  "engines": { "node": ">=18" }
+}
